@@ -430,7 +430,7 @@ wheels = [
 
 [[package]]
 name = "dashbox"
-version = "0.1.8.post202612050804"
+version = "0.1.8.post202612091143"
 source = { editable = "." }
 dependencies = [
     { name = "bcrypt" },
@@ -458,7 +458,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-xdist", marker = "extra == 'dev'", specifier = ">=3.6.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.32.0,<1" },
-    { name = "yt-dlp", extras = ["default", "curl-cffi"], specifier = ">=2026.12.4.232701.dev0" },
+    { name = "yt-dlp", extras = ["default", "curl-cffi"], specifier = ">=2026.12.8.232658.dev0" },
 ]
 provides-extras = ["dev"]
 
@@ -1167,11 +1167,11 @@ wheels = [
 
 [[package]]
 name = "yt-dlp"
-version = "2026.12.4.232701.dev0"
+version = "2026.12.8.232658.dev0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/7d/28/306f41c595d1590e4c47d406be79e206a7ec4577013ec4261b568328c391/yt_dlp-2026.12.4.232701.dev0.tar.gz", hash = "sha256:d604271ad1c7b2d0e4b67d83b67818fb016c1500bc1cec2aabc5cf0452a731ed", size = 3056872, upload-time = "2026-12-04T23:31:56.08Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/72/87/f52852d9dc1fd35d04997b73f26ebe86bc9a5f0dd3da58f05054aadeae54/yt_dlp-2026.12.8.232658.dev0.tar.gz", hash = "sha256:9f148bb17d0eed7be34a3e02a1dbc22425a9c76176c9d73f296c56bc5d3ec7e0", size = 3068099, upload-time = "2026-12-08T23:31:55.709Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a8/68/a6ef94fa3f6d53635dc1730f125af4fd2595171b00969340129873b872a8/yt_dlp-2026.12.4.232701.dev0-py3-none-any.whl", hash = "sha256:3288d8dba02c6b681c1c60c64fd9b47beacb249f646a498a1f43086c45d54acc", size = 3189626, upload-time = "2026-12-04T23:31:54.217Z" },
+    { url = "https://files.pythonhosted.org/packages/38/6e/86a39c8fdcda497a00d4fd2cd303264f7ed9221fcc0fdff6e4da6e5bf16a/yt_dlp-2026.12.8.232658.dev0-py3-none-any.whl", hash = "sha256:b6c81cd59febf5ba84e969001ee0a6275dc29d56a4a911e0b0d74d59a622aa09", size = 3200464, upload-time = "2026-12-08T23:31:53.287Z" },
 ]
 
 [package.optional-dependencies]
@@ -1192,9 +1192,9 @@ default = [
 
 [[package]]
 name = "yt-dlp-ejs"
-version = "0.8.0"
+version = "0.9.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d3/e6/cceb9530e8f4e5940f6f7822d90e9d94f1b85343329a16baaf47bbbb3de1/yt_dlp_ejs-0.8.0.tar.gz", hash = "sha256:d5fa1639f63b5c4af8d932495f60689d5370f1a095782c944f7f62a303eb104e", size = 96571, upload-time = "2026-03-17T22:49:19.299Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/96/c5f49d5956321b53527da3081dba59f09b9485916e03208a66456045b734/yt_dlp_ejs-0.9.0.tar.gz", hash = "sha256:2a2c83c142f2db31bb088bbd40eb29ea3cd4740d501d7d4d895a7d29f3582561", size = 48644, upload-time = "2026-12-05T23:06:25.014Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/bd/520769863744b669440a924271a6159ddd82ad5ae26b4ac4d4b69e9f8d44/yt_dlp_ejs-0.8.0-py3-none-any.whl", hash = "sha256:79300e5fca7f937a1eeede11f0456862c1b41107ce1d726871e0207424f4bdb4", size = 53443, upload-time = "2026-03-17T22:49:17.736Z" },
+    { url = "https://files.pythonhosted.org/packages/96/5b/283da7401a1450e3da44781dc95c6877ffb66769094e4cccf2a3f5443a66/yt_dlp_ejs-0.9.0-py3-none-any.whl", hash = "sha256:26645e3c6ef8cf9fe1ecd99fbbc56c4e2571ee00d0e405bf042b8ceeed55659b", size = 48415, upload-time = "2026-12-05T23:06:23.648Z" },
 ]
