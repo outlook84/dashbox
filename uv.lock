@@ -430,7 +430,7 @@ wheels = [
 
 [[package]]
 name = "dashbox"
-version = "0.1.8.post202612141432"
+version = "0.1.8.post202612151410"
 source = { editable = "." }
 dependencies = [
     { name = "bcrypt" },
@@ -458,7 +458,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-xdist", marker = "extra == 'dev'", specifier = ">=3.6.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.32.0,<1" },
-    { name = "yt-dlp", extras = ["default", "curl-cffi"], specifier = ">=2026.12.13.232732.dev0" },
+    { name = "yt-dlp", extras = ["default", "curl-cffi"], specifier = ">=2026.12.14.235905.dev0" },
 ]
 provides-extras = ["dev"]
 
@@ -1167,11 +1167,11 @@ wheels = [
 
 [[package]]
 name = "yt-dlp"
-version = "2026.12.13.232732.dev0"
+version = "2026.12.14.235905.dev0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ac/55/c985c08cd3a6377477adcaf4889e76ab31eaac384db53d442f275a5cac32/yt_dlp-2026.12.13.232732.dev0.tar.gz", hash = "sha256:a55115a94795871c8bae1d63a40d16f80205678dfb3bb8f7dda519d747b9b6b9", size = 3070807, upload-time = "2026-12-13T23:34:37.1Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/35/16/a1b26ea2bb1c08b1a5331530f000d05c31ef96750077fd7a9e90548d63c5/yt_dlp-2026.12.14.235905.dev0.tar.gz", hash = "sha256:2e73a29be74ef49e8329e5fad1912f3707e9dffc9ab56b16c7d33129efd8fd45", size = 3071299, upload-time = "2026-12-15T00:03:58.975Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c6/80/4d0afe0c0174bfc574c86d9c43e8c9c86da4a671d4d689badfef58e07c0b/yt_dlp-2026.12.13.232732.dev0-py3-none-any.whl", hash = "sha256:122702d7e93eb785cd186d2ae747874639f035acaa55075657ddd41769e7ce9d", size = 3201365, upload-time = "2026-12-13T23:34:34.698Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/b1/a35cc909b3b91b07bfc3c621b8114a21b15e6a0d09f4e16f8a54500c893e/yt_dlp-2026.12.14.235905.dev0-py3-none-any.whl", hash = "sha256:ce25efadaac0c1800fbfa60605187b8154b844de18ce55b4c33d93c32f1f5366", size = 3201508, upload-time = "2026-12-15T00:03:56.612Z" },
 ]
 
 [package.optional-dependencies]
